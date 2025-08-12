@@ -1,0 +1,312 @@
+@import url("https://use.typekit.net/yby5dzg.css");
+
+* {
+    font-family: navigo, sans-serif;
+    font-weight: 300;
+}
+/* Style the form */
+.ticket-text {
+    font-size: 18px !important;
+}
+.ticket-price {
+    font-size: 28px !important;
+    margin-top: 5px !important;
+}
+.info {
+    flex-direction: row !important;
+    align-items: baseline !important;
+}
+.info_img {
+    padding-right: 10px;
+}
+.logo_aty {
+    max-width: 100%;
+}
+.last_page {
+    text-align: center !important;
+}
+#regForm {
+    background-color: #ffffff;
+    margin: auto;
+    width: 100%;
+    min-width: 300px;
+  }
+
+  .select-css { 
+    box-sizing: border-box;
+    width: 100%;
+    height: 36px;
+    padding: 0 8px;
+    border: 0;
+    border-radius: 4px;
+    color: #1c1819;
+    font-size: 14px;
+    line-height: 18px;
+    background: #ffffff;
+    outline: none;
+    box-shadow: 0 0 0 1px #1c181933;
+    -webkit-appearance: none;
+    max-width: 208px;
+    background: url('../img/32.png') no-repeat right, #fff;
+  }
+  .button {
+    padding-top: 20px;
+  }
+  @media  (max-width: 768px) {
+    .select-css {
+      max-width: 100%;
+    }
+    .mobile-none {
+        display: none;
+    }
+    .ticket-price {
+        margin-top: 10px !important;
+        
+    }
+    .ticket-text {
+        font-weight: 500 !important;
+    }
+    .ui-btn {
+        max-width: 100% !important;
+    }
+
+  }
+  .full {
+    max-width: 250px !important;
+}
+  
+
+  /* Style the input fields */
+  input {
+    padding: 10px;
+    width: 100%;
+    font-size: 17px;
+    font-family: Raleway;
+    border: 1px solid #aaaaaa;
+  }
+  
+  /* Mark input boxes that gets an error on validation: */
+  input.invalid {
+    border: 1px solid #ed8585 !important;
+    box-shadow: 0 0 0 1px #ff0b4833 !important;
+  }
+  
+  /* Hide all steps by default: */
+  .tab {
+    display: none;
+  }
+  
+  /* Make circles that indicate the steps of the form: */
+  .step {
+    height: 22px;
+    width: 22px;
+    /* margin: 0 2px; */
+    background-color: #bbbbbb;
+    border: none;
+    border-radius: 50%;
+    display: inline-block;
+    opacity: 0.5;
+}
+  
+  /* Mark the active step: */
+  .step.active {
+    opacity: 1;
+  }
+  
+  /* Mark the steps that are finished and valid: */
+  .step.finish {
+    background-color: #2a81dd;
+    background: #2a81dd !important;
+  }
+
+  .container {
+    margin: auto;
+  }
+  ._1178 {
+    max-width: 724px;
+  }
+
+  .conf-payment-progress {
+    display: flex;
+    margin-top: 32px;
+}
+
+.conf-payment-progress__item.active {
+    color: #1c1819;
+}
+
+.conf-payment-progress__item {
+    display: flex;
+    align-items: center;
+    color: #888b94;
+    font-size: 14px;
+    line-height: 24px;
+
+}
+.conf-payment-progress__item:before {
+    position: relative;
+    top: 12px;
+    margin: 0 0 0 28px;
+    width: calc(100% - 34px);
+    height: 3px;
+    border-radius: 2px;
+    background: #d4d4da;
+}
+.conf-payment-progress__num {
+    flex-shrink: 0;
+    width: 22px;
+    height: 22px;
+    margin-right: 8px;
+    border-radius: 50%;
+    color: #fff;
+    font-size: 13px;
+    line-height: 22px;
+    text-align: center;
+
+}
+.conf-payment-progress__item:not(:last-child):after {
+    display: block;
+    width: 60px;
+    height: 3px;
+    margin: 0 8px;
+    border-radius: 2px;
+    background: #d4d4da;
+    content: "";
+}
+
+.conf-payment-form {
+    position: relative;
+    margin-top: 24px;
+    padding: 20px;
+    border: 1px solid #ebebeb;
+    border-radius: 16px;
+    background: #ffffff;
+}
+.conf-payment-form__row {
+    display: flex;
+}
+.conf-payment-form__item {
+    display: flex;
+    flex-direction: column;
+    /* width: 33.3%; */
+    min-height: 70px;
+    padding: 10px 5px;
+    min-width: 235px;
+}
+.conf-payment-form__legend {
+    margin-bottom: 2px;
+    color: #1c1819;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 24px;
+    white-space: nowrap;
+}
+select.input.ui-input, textarea.ui-input {
+    box-sizing: border-box;
+    width: 100%;
+    height: 36px;
+    padding: 0 8px;
+    border: 0;
+    border-radius: 4px;
+    color: #1c1819;
+    font-size: 14px;
+    line-height: 18px;
+    background: #ffffff;
+    outline: none;
+    box-shadow: 0 0 0 1px #1c181933;
+    -webkit-appearance: none;
+    max-width: 208px;
+}
+input.ui-input, textarea.ui-input {
+    box-sizing: border-box;
+    width: 100%;
+    height: 36px;
+    padding: 0 8px;
+    border: 0;
+    border-radius: 4px;
+    color: #1c1819;
+    font-size: 14px;
+    line-height: 18px;
+    background: #ffffff;
+    outline: none;
+    box-shadow: 0 0 0 1px #1c181933;
+    -webkit-appearance: none;
+    max-width: 208px;
+}
+.ui-btn {
+    border: none;
+    background: transparent;
+    position: relative;
+    display: inline-block;
+    height: 50px;
+    padding: 0 16px;
+    border: solid 1px rgba(28,24,25,.1);
+    border-radius: 8px;
+    font-size: 14px;
+    line-height: 34px;
+    text-align: center;
+    text-decoration: none;
+    background: #FEF050;
+    outline: none;
+    cursor: pointer;
+    color: #000;
+    font-size: 14px;
+    font-weight: 600;
+    max-width: 208px;
+}
+.conf-payment-form__privacy-check {
+    display: flex;
+    font-size: 11px;
+    line-height: 20px;
+    cursor: pointer;
+}
+.conf-payment-form__check-inp {
+    position: relative;
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    width: 16px;
+    height: 16px;
+    margin: 2px 8px 0 0;
+}
+
+.conf-payment-form__check-inp input {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    border: 1px solid rgba(28,24,25,.1);
+    border-radius: 4px;
+}
+@media only screen and (max-width: 600px) {
+    .conf-payment-form__row {
+        flex-wrap: wrap;
+}
+.conf-payment-form__item {
+    width: 100%!important;
+    padding: 8px;
+}
+.conf-payment-progress__item {
+    flex-direction: column;
+    align-items: flex-start;
+    width: 30%;
+    padding: 4px 0;
+    white-space: nowrap;
+}
+.conf-payment-progress__item:first-child, .conf-payment-progress__item:last-child {
+    width: 35%;
+}
+.conf-payment-progress__item:before {
+    content: "";
+}
+.conf-payment-progress__item:not(:last-child):after {
+    display: none;
+}
+input.ui-input, textarea.ui-input {
+    max-width: 100%;
+}
+}
+
+input.error {
+  box-shadow: 0 0 0 1px #ff1a1a;
+}

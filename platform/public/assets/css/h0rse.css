@@ -1,0 +1,82 @@
+.resp-tab {
+    border-radius: 5px;
+    font-weight: normal;
+    border: none;
+    border-collapse: collapse;
+    width: 100%;
+    max-width: 100%;
+}
+.resp-tab th, .resp-tab td {
+    padding: 10px 20px;
+    font-size: 12px;
+    border: none;
+    vertical-align: middle;
+}
+.resp-tab th {
+    color: rgb(255, 255, 255);
+    background: #7c1818;
+    font-weight: bold; 
+    font-size: 10px !important;
+    text-align: left;    
+    vertical-align: middle;
+}
+.resp-tab tr:nth-child(even) {
+    background: #ffedf2;
+}
+.resp-tab td span {
+    background: #337AB7;
+    color: #FFF;
+    font-size: 11px;
+    font-weight: bold;
+    text-transform: uppercase;        
+    padding: 5px 10px;
+    top: 0;
+    left: 0;    
+}
+@media(max-width: 768px) {
+    .resp-tab thead {
+        display: none;
+    }
+    .resp-tab tr {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        margin-bottom: 30px;
+    }
+    .resp-tab td {
+        margin: 0 -1px -1px 0;
+        padding-top: 35px;
+        position: relative;
+        width: 50%;
+    }
+    .resp-tab td span {
+        display: block;
+    }
+}
+@media(max-width: 480px) {
+    .resp-tab td {
+        width: 100%;
+    }
+}
+
+.rowflex {
+    display: flex;
+}
+
+.table td, .table th, .card .table td, .card .table th, .card .dataTable td, .card .dataTable th {
+    padding: 2px 8px !important;
+}
+
+.esp-tab th, .resp-tab td {
+    font-size: 11px;
+}
+
+.resp-tab th, .resp-tab td  {
+    font-size: 11px;
+}
+.namebold {
+    height: 35px;
+}
+table.dataTable>thead .sorting:before, table.dataTable>thead .sorting:after, table.dataTable>thead .sorting_asc:before, table.dataTable>thead .sorting_asc:after, table.dataTable>thead .sorting_desc:before, table.dataTable>thead .sorting_desc:after, table.dataTable>thead .sorting_asc_disabled:before, table.dataTable>thead .sorting_asc_disabled:after, table.dataTable>thead .sorting_desc_disabled:before, table.dataTable>thead .sorting_desc_disabled:after {
+    bottom: 0.9em !important;
+}
