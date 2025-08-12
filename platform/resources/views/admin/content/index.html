@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevOpsDay | Покупка билета</title>
+    <link rel="stylesheet" href="css/form.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container _1178">
+    <h1>Покупка билета на DevOpsDay Almaty '22</h1>
+    <p class="subtitle">8 октября, 9:00, Алматы, пр-т Достык 104, кинотеатр «Арман»</p>
+    <p class="discription">Выбрав своё направление, вы в любом случае сможете перемещаться между залами, чтобы послушать доклад из другого потока</p>
+    <form id="regForm" action="">
+       <!-- <div style="text-align:center;margin-top:40px;">
+            <span class="step">1 Регистрация</span>
+            <span class="step"></span>
+            <span class="step"></span>
+
+          </div> -->
+
+          <div class="conf-payment-progress">
+            <div class="conf-payment-progress__item active">
+                <div class="conf-payment-progress__num"><span class="step">1</span></div>
+                <p class="conf-payment-progress__title">Регистрация</p>
+            </div>
+            <div class="conf-payment-progress__item">
+                <div class="conf-payment-progress__num"><span class="step">2</span></div>
+                <p class="conf-payment-progress__title">Оплата</p>
+            </div>
+            <div class="conf-payment-progress__item">
+                <div class="conf-payment-progress__num"><span class="step">3</span></div>
+                <p class="conf-payment-progress__title">DevOpsDay Almaty</p>
+            </div>
+        </div>
+        
+       
+        <!-- One "tab" for each step in the form: -->
+        <div class="tab">
+            <div class="conf-payment-form">
+          
+                
+                <div class="conf-payment-form__row">
+                    <div class="conf-payment-form__item">
+                        <p class="conf-payment-form__legend" oninput="this.className = ''">Имя *</p>
+                        <input class="ui-input" />
+                        <!---->
+                    </div>
+                    <div class="conf-payment-form__item">
+                        <p class="conf-payment-form__legend">Фамилия *</p>
+                        <input class="ui-input" />
+                        <!---->
+                    </div>
+                    <div class="conf-payment-form__item">
+                        <p class="conf-payment-form__legend">Город *</p>
+                        <input class="ui-input" />
+                        <!---->
+                    </div>
+                </div>
+                <div class="conf-payment-form__row">
+                    <div class="conf-payment-form__item">
+                        <p class="conf-payment-form__legend">Телефон *</p>
+                        <input id="phone" class="ui-input" placeholder="+" />
+                        <!---->
+                    </div>
+                    <div class="conf-payment-form__item">
+                        <p class="conf-payment-form__legend">E-mail *</p>
+                        <input class="ui-input" id="mail" />
+                        <!---->
+                    </div>
+                </div>
+                <div class="conf-payment-form__row">
+                    <div class="conf-payment-form__item">
+                        <p class="conf-payment-form__legend">Компания *</p>
+                        <input class="ui-input" />
+                        <!---->
+                    </div>
+                    <div class="conf-payment-form__item">
+                        <p class="conf-payment-form__legend">Должность</p>
+                        <input class="ui-input" />
+                        <!---->
+                    </div>
+                </div>
+                <div class="conf-payment-form__row">
+                    <div class="conf-payment-form__item conf-payment-form__submit">
+                        <button type="button" class="ui-btn ui-btn--blue" id="nextBtn" onclick="nextPrev(1)">Перейти к оплате</button>
+                        <!---->
+                    </div>
+                    <div class="conf-payment-form__item conf-payment-form__privacy">
+                        <label class="conf-payment-form__privacy-check">
+                            <span class="conf-payment-form__check-inp"><input type="checkbox"  checked/><i class="fi-check-big"></i></span>
+                            <span>
+                                Я подтверждаю своё согласие <span class="no-break">на обработку</span> персональных данных <span class="no-break">в соответствии</span> <span class="no-break">с условиями</span>
+                                <a class="ui-link" href="/terms.pdf" download=""> Пользовательского соглашения </a>
+                            </span>
+                        </label>
+                        <!---->
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+        
+        <div class="tab">Оплата iframe после подтверждения ведет обратно на лендинг с модалкой спасибо
+        
+        </div>
+        
+      <!--  <div class="tab">Спасибо за регистрацию!
+            <p><a href="">Вернуться на главную</a></p>
+       
+        </div>-->
+        
+
+        
+        <!-- <div style="overflow:auto;">
+          <div style="float:right;">
+            <button type="button" id="prevBtn" onclick="nextPrev(-1)">Previous</button>
+            <button type="button" id="nextBtn" onclick="nextPrev(1)">Перейти к оплате</button>
+          </div>
+        </div> -->
+        
+        <!-- Circles which indicates the steps of the form: -->
+
+        
+        </form>
+    </div>
+        <script type="text/javascript" src="js/form.js"></script>
+        <script type="text/javascript" src="https://code.jquery.com/jquery-3.6.1.min.js"></script>
+        <script type="text/javascript" src="js/jquery.maskedinput.min.js"></script>
+        <script>
+            //Код jQuery, установливающий маску для ввода телефона элементу input
+            //1. После загрузки страницы,  когда все элементы будут доступны выполнить...
+            $(function(){
+              //2. Получить элемент, к которому необходимо добавить маску
+              $("#phone").mask("+7(799) 999-9999");
+            });
+        </script>
+</body>
+</html>
